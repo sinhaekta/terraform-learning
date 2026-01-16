@@ -18,11 +18,11 @@ Terraform is an Infrastructure as Code (IaC) tool by HashiCorp that lets you:
 **Note:** Terraform compares desired state (code) vs current state (state file).
 
 **Key Files:**
-*main.tf* -> Resources
-*variables.tf* -> Input variables
-*outputs.tf* -> Output variables
-*terraform.tfstate* -> Current infra state
+-> *main.tf* -> Resources
+-> *variables.tf* -> Input variables
+-> *outputs.tf* -> Output variables
+-> *terraform.tfstate* -> Current infra state
 
-**Note** Terraform automatically refreshes state during: *terraform plan* and *terraform apply* not during terraform init.
+**Note:** Terraform automatically refreshes state during: *terraform plan* and *terraform apply* not during terraform init.
 
 *terraform init* Downloads provider plugins, modules, configures the backend (local / S3 / remote), prepares the working directory for Terraform commands
